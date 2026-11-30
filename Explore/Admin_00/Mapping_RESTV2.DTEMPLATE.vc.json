@@ -7,8 +7,11 @@
     "specialCharacterSupport" : "false",
     "links" : [
       {
-        "link" : "Source -> Target",
-        "groupLink" : "root -> DefaultGroup"
+        "link" : "Expression -> Target"
+      },
+      {
+        "link" : "Source -> Expression",
+        "groupLink" : "weather -> DefaultGroup"
       }
     ],
     "transformations" : [
@@ -511,8 +514,34 @@
             "useSuccessFile" : "false"
           }
         }
+      },
+      {
+        "augmented" : "false",
+        "createTime" : "2026-11-30T11:09:40.025Z",
+        "name" : "Expression",
+        "groups" : [
+          {
+            "input" : "true",
+            "name" : "DefaultGroup",
+            "output" : "true",
+            "rules" : [
+              {
+                "bulkRename" : "false",
+                "include" : "true"
+              }
+            ]
+          }
+        ],
+        "windowConfigurationEnabled" : "false",
+        "windowSpec" : {
+          "allRowsFollowing" : "false",
+          "allRowsPreceding" : "false",
+          "endOffset" : 0,
+          "startOffset" : 0,
+          "partitionKeys" : null
+        }
       }
     ]
   },
-  "vcsExportTime" : "2026-11-30 11:07:29 UTC"
+  "vcsExportTime" : "2026-11-30 11:10:17 UTC"
 }
