@@ -1,5 +1,6 @@
 {
   "content" : {
+    "description" : "description here",
     "allowMaxFieldLength" : "false",
     "bigIntConvertType" : "ONLY_BIGINT",
     "documentType" : "MAPPING",
@@ -543,5 +544,5 @@
       }
     ]
   },
-  "vcsExportTime" : "2026-11-30 11:10:17 UTC"
+  "vcsExportTime" : "2026-12-02 09:17:31 UTC"
 }
